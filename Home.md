@@ -1,0 +1,1 @@
+ncsoft lineage2 na server awesome things
