@@ -1,1 +1,1 @@
-ncsoft lineage2 na server awesome things
+![](https://docs.google.com/drawings/d/e/2PACX-1vSk5MSvk8DSKmFQjIswWnoaoOCY4EscJ4qs3wnpx4fDDVjdUjounBtUEcu7tgFLFuNepyOW4V5CJ5t-/pub?w=40&h=30) ncsoft lineage2 na server awesome things
